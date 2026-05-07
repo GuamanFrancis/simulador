@@ -1,0 +1,320 @@
+{
+  "format": "glb",
+  "created_for": "web_pc_assembly_simulator",
+  "coordinate_notes": "Blender coordinates. Import in Three.js with GLTFLoader; Y is depth, Z is up.",
+  "animation": {
+    "start_frame": 1,
+    "end_frame": 300,
+    "fps": 24
+  },
+  "assets": [
+    {
+      "id": "case",
+      "label": "Gabinete PC abierto con profundidad real",
+      "root": "Root_Gabinete_PC_abierto_animable",
+      "animated_file": "case_animated.glb",
+      "static_file": "case_static.glb",
+      "object_count": 290,
+      "bounds": {
+        "min": [
+          -5.999033451080322,
+          -1.6675000190734863,
+          -0.48500001430511475
+        ],
+        "max": [
+          0.6449999809265137,
+          0.9900000095367432,
+          4.585000038146973
+        ],
+        "size": [
+          6.644033432006836,
+          2.6575000286102295,
+          5.070000171661377
+        ],
+        "center": [
+          -2.6770167350769043,
+          -0.3387500047683716,
+          2.049999952316284
+        ]
+      }
+    },
+    {
+      "id": "motherboard",
+      "label": "Motherboard ATX instalada/animable",
+      "root": "Root_Motherboard_ATX_animable",
+      "animated_file": "motherboard_animated.glb",
+      "static_file": "motherboard_static.glb",
+      "object_count": 402,
+      "bounds": {
+        "min": [
+          -5.4843292236328125,
+          -0.9639483690261841,
+          0.6076341867446899
+        ],
+        "max": [
+          -1.9693293571472168,
+          -0.5563869476318359,
+          4.327634334564209
+        ],
+        "size": [
+          3.5149998664855957,
+          0.40756142139434814,
+          3.7200002670288086
+        ],
+        "center": [
+          -3.7268292903900146,
+          -0.76016765832901,
+          2.4676342010498047
+        ]
+      }
+    },
+    {
+      "id": "psu",
+      "label": "Fuente de poder ATX",
+      "root": "Root_PSU_ATX_animable",
+      "animated_file": "psu_animated.glb",
+      "static_file": "psu_static.glb",
+      "object_count": 117,
+      "bounds": {
+        "min": [
+          -5.464754104614258,
+          -0.9197705388069153,
+          -0.42500001192092896
+        ],
+        "max": [
+          -3.6352460384368896,
+          0.873770534992218,
+          0.6239181160926819
+        ],
+        "size": [
+          1.8295080661773682,
+          1.7935410737991333,
+          1.0489181280136108
+        ],
+        "center": [
+          -4.550000190734863,
+          -0.023000001907348633,
+          0.09945905208587646
+        ]
+      }
+    },
+    {
+      "id": "cpu",
+      "label": "Procesador LGA1700",
+      "root": "Root_CPU_LGA1700_animable",
+      "animated_file": "cpu_animated.glb",
+      "static_file": "cpu_static.glb",
+      "object_count": 56,
+      "bounds": {
+        "min": [
+          -4.068756103515625,
+          -1.084386944770813,
+          2.8389456272125244
+        ],
+        "max": [
+          -3.5199034214019775,
+          -0.9543870091438293,
+          3.2963225841522217
+        ],
+        "size": [
+          0.5488526821136475,
+          0.12999993562698364,
+          0.45737695693969727
+        ],
+        "center": [
+          -3.7943296432495117,
+          -1.0193870067596436,
+          3.067634105682373
+        ]
+      }
+    },
+    {
+      "id": "ram_1",
+      "label": "Modulo RAM RGB 1",
+      "root": "Root_RAM_DDR5_RGB_1_animable",
+      "animated_file": "ram_1_animated.glb",
+      "static_file": "ram_1_static.glb",
+      "object_count": 22,
+      "bounds": {
+        "min": [
+          -2.929858922958374,
+          -1.0958870649337769,
+          2.374417781829834
+        ],
+        "max": [
+          -2.7587997913360596,
+          -0.9313869476318359,
+          4.07810640335083
+        ],
+        "size": [
+          0.17105913162231445,
+          0.16450011730194092,
+          1.703688621520996
+        ],
+        "center": [
+          -2.844329357147217,
+          -1.0136370658874512,
+          3.226262092590332
+        ]
+      }
+    },
+    {
+      "id": "ram_2",
+      "label": "Modulo RAM RGB 2",
+      "root": "Root_RAM_DDR5_RGB_2_animable",
+      "animated_file": "ram_2_animated.glb",
+      "static_file": "ram_2_static.glb",
+      "object_count": 22,
+      "bounds": {
+        "min": [
+          -2.7698588371276855,
+          -1.0958870649337769,
+          2.374417781829834
+        ],
+        "max": [
+          -2.598799705505371,
+          -0.9313869476318359,
+          4.07810640335083
+        ],
+        "size": [
+          0.17105913162231445,
+          0.16450011730194092,
+          1.703688621520996
+        ],
+        "center": [
+          -2.6843292713165283,
+          -1.0136370658874512,
+          3.226262092590332
+        ]
+      }
+    },
+    {
+      "id": "ram_3",
+      "label": "Modulo RAM RGB 3",
+      "root": "Root_RAM_DDR5_RGB_3_animable",
+      "animated_file": "ram_3_animated.glb",
+      "static_file": "ram_3_static.glb",
+      "object_count": 22,
+      "bounds": {
+        "min": [
+          -2.609858989715576,
+          -1.0958870649337769,
+          2.374417781829834
+        ],
+        "max": [
+          -2.4387998580932617,
+          -0.9313869476318359,
+          4.07810640335083
+        ],
+        "size": [
+          0.17105913162231445,
+          0.16450011730194092,
+          1.703688621520996
+        ],
+        "center": [
+          -2.524329423904419,
+          -1.0136370658874512,
+          3.226262092590332
+        ]
+      }
+    },
+    {
+      "id": "ram_4",
+      "label": "Modulo RAM RGB 4",
+      "root": "Root_RAM_DDR5_RGB_4_animable",
+      "animated_file": "ram_4_animated.glb",
+      "static_file": "ram_4_static.glb",
+      "object_count": 22,
+      "bounds": {
+        "min": [
+          -2.449859142303467,
+          -1.0958870649337769,
+          2.374417781829834
+        ],
+        "max": [
+          -2.2788000106811523,
+          -0.9313869476318359,
+          4.07810640335083
+        ],
+        "size": [
+          0.17105913162231445,
+          0.16450011730194092,
+          1.703688621520996
+        ],
+        "center": [
+          -2.3643295764923096,
+          -1.0136370658874512,
+          3.226262092590332
+        ]
+      }
+    },
+    {
+      "id": "gpu",
+      "label": "Tarjeta grafica PCIe",
+      "root": "Root_GPU_PCIe_animable",
+      "animated_file": "gpu_animated.glb",
+      "static_file": "gpu_static.glb",
+      "object_count": 82,
+      "bounds": {
+        "min": [
+          -5.928894996643066,
+          -1.5844606161117554,
+          1.5186290740966797
+        ],
+        "max": [
+          -2.575345516204834,
+          -1.0083069801330566,
+          3.0132505893707275
+        ],
+        "size": [
+          3.3535494804382324,
+          0.5761536359786987,
+          1.4946215152740479
+        ],
+        "center": [
+          -4.252120018005371,
+          -1.2963838577270508,
+          2.265939712524414
+        ]
+      }
+    },
+    {
+      "id": "cables",
+      "label": "Cables PSU a motherboard/GPU",
+      "animated_file": "cables_static.glb",
+      "static_file": "cables_static.glb",
+      "object_count": 2,
+      "bounds": {
+        "min": [
+          -4.114542007446289,
+          -1.6150047779083252,
+          0.3326876163482666
+        ],
+        "max": [
+          -2.015498399734497,
+          -0.4627605676651001,
+          3.2005913257598877
+        ],
+        "size": [
+          2.099043607711792,
+          1.152244210243225,
+          2.867903709411621
+        ],
+        "center": [
+          -3.0650200843811035,
+          -1.0388827323913574,
+          1.7666394710540771
+        ]
+      }
+    }
+  ],
+  "complete_scene": {
+    "file": "pc_assembly_complete_animated.glb",
+    "type": "complete_animated_scene",
+    "contains": "case, motherboard, psu, cpu, ram, gpu, cables, camera, lights, animation keyframes"
+  },
+  "complete_static_scene": {
+    "file": "pc_assembly_complete_static.glb",
+    "type": "complete_static_scene"
+  }
+}

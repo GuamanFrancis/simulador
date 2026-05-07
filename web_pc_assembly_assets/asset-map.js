@@ -1,0 +1,103 @@
+export const PC_ASSEMBLY_ASSETS = {
+  basePath: './',
+  complete: {
+    animated: 'pc_assembly_complete_animated.glb',
+    static: 'pc_assembly_complete_static.glb',
+  },
+  parts: [
+    {
+      id: 'case',
+      label: 'Gabinete PC abierto',
+      file: 'case_static.glb',
+      animatedFile: 'case_animated.glb',
+      requiredAfter: null,
+      installOrder: 0,
+    },
+    {
+      id: 'psu',
+      label: 'Fuente de poder ATX',
+      file: 'psu_static.glb',
+      animatedFile: 'psu_animated.glb',
+      requiredAfter: 'case',
+      installOrder: 1,
+      startOffset: [-2.2, -1.4, 0.1],
+    },
+    {
+      id: 'motherboard',
+      label: 'Motherboard ATX',
+      file: 'motherboard_static.glb',
+      animatedFile: 'motherboard_animated.glb',
+      requiredAfter: 'case',
+      installOrder: 2,
+      startOffset: [2.6, -1.35, 0.1],
+    },
+    {
+      id: 'cpu',
+      label: 'Procesador LGA1700',
+      file: 'cpu_static.glb',
+      animatedFile: 'cpu_animated.glb',
+      requiredAfter: 'motherboard',
+      installOrder: 3,
+      startOffset: [1.3, -1.2, 1.1],
+    },
+    {
+      id: 'ram_1',
+      label: 'RAM RGB 1',
+      file: 'ram_1_static.glb',
+      animatedFile: 'ram_1_animated.glb',
+      requiredAfter: 'motherboard',
+      installOrder: 4,
+      startOffset: [0, -1.35, 0.6],
+    },
+    {
+      id: 'ram_2',
+      label: 'RAM RGB 2',
+      file: 'ram_2_static.glb',
+      animatedFile: 'ram_2_animated.glb',
+      requiredAfter: 'motherboard',
+      installOrder: 5,
+      startOffset: [0, -1.35, 0.65],
+    },
+    {
+      id: 'ram_3',
+      label: 'RAM RGB 3',
+      file: 'ram_3_static.glb',
+      animatedFile: 'ram_3_animated.glb',
+      requiredAfter: 'motherboard',
+      installOrder: 6,
+      startOffset: [0, -1.35, 0.7],
+    },
+    {
+      id: 'ram_4',
+      label: 'RAM RGB 4',
+      file: 'ram_4_static.glb',
+      animatedFile: 'ram_4_animated.glb',
+      requiredAfter: 'motherboard',
+      installOrder: 7,
+      startOffset: [0, -1.35, 0.75],
+    },
+    {
+      id: 'gpu',
+      label: 'Tarjeta grafica PCIe',
+      file: 'gpu_static.glb',
+      animatedFile: 'gpu_animated.glb',
+      requiredAfter: 'motherboard',
+      installOrder: 8,
+      startOffset: [2.8, -1.4, 0.15],
+    },
+    {
+      id: 'cables',
+      label: 'Cables PSU/GPU',
+      file: 'cables_static.glb',
+      animatedFile: 'cables_static.glb',
+      requiredAfter: 'gpu',
+      installOrder: 9,
+      interaction: 'fade-in',
+    },
+  ],
+};
+
+export const PC_ASSEMBLY_SEQUENCE = PC_ASSEMBLY_ASSETS.parts
+  .slice()
+  .sort((a, b) => a.installOrder - b.installOrder);
+
